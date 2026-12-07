@@ -1,0 +1,13 @@
+{
+  "name": "plyometricai",
+  "version": "1.0.0",
+  "description": "Ask about your vertical jump: measured jumps, your trend and PR, your training plan and log. Your own PlyoMetricAI data, read-only; connect with a one-time code from the PlyoMetricAI app. By Adelyons.",
+  "mcpServers": {
+    "plyometricai": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/plyometricai/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
